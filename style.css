@@ -1,0 +1,135 @@
+body {
+    background-color: #010104;
+    color: #f3f4f6;
+    font-family: Tahoma, Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding-top: 50px;
+
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+#score {
+    padding: 10px 14px;
+    font-size: 16px;
+    border: 1px solid #514dbd;
+    border-radius: 6px;
+    width: 220;
+    text-align: center;
+    margin-bottom: 12px;
+    outline: none;
+    background-color: #11111a;
+    color: #ffffff;
+}
+
+#score:focus {
+    border-color: #7c78ff;
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 15px;
+    color: #ffffff;
+    background-color: #27273a;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #383852;
+}
+
+.grade-btn {
+    background-color: #514dbd;
+    padding: 10px 18px;
+    color: #ffffff;
+}
+
+.grade-btn:hover {
+    background-color: #1c1a57;
+}
+
+#result {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.pass-text {
+    color: #22c55e;
+}
+
+.fail-text {
+    color: #ef4444;
+}
+
+.theme-btn {
+    background-color: linear-gradient(135deg, #514dbd, #7c78ff);
+    color: #ffffff;
+    padding: 10px 18px;
+    border:none;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap:8px;
+    box-shadow: 0 4px 15px rgba(81, 77, 189, 0.35);
+ transition: transform 0.25s ease, background-color 0.35s ease, box-shadow 0.35s ease, color 0.35s ease;
+}
+
+.theme-btn:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 6px 20px rgba(124, 120, 255, 0.5);
+}
+
+.theme-btn:active {
+  transform: scale(0.95);
+}
+
+@keyframes popIcon {
+  0% { transform: rotate(-25deg) scale(0.7); }
+  60% { transform: rotate(15deg) scale(1.15); }
+  100% { transform: rotate(0deg) scale(1); }
+}
+
+.icon-animate {
+  display: inline-block;
+  animation: popIcon 0.4s ease;
+}
+
+body, #score, button, p, h2 {
+  transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+body.light-mode {
+  background-color: #f4f5fa;
+  color: #181826;
+}
+
+body.light-mode h2 {
+  color: #11111d;
+}
+
+body.light-mode #score {
+  background-color: #ffffff;
+  color: #181826;
+  border-color: #514dbd;
+}
+
+body.light-mode .theme-btn {
+  background: linear-gradient(135deg, #1e1b4b, #312e81);
+  color: #fef08a;
+  box-shadow: 0 4px 14px rgba(30, 27, 75, 0.25);
+}
+
+body.light-mode .theme-btn:hover {
+  box-shadow: 0 6px 18px rgba(30, 27, 75, 0.38);
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>نتيجة الطالب</title>
+</head>
+<body>
+    <button id="theme-btn" class="theme-btn" onclick="toggletheme()">
+        <span id="theme-icon">☀️</span>
+        <span id="theme-text">الوصع النهاري</span>
+    </button>
+    <br><br>
+    <h2>التحقق من نتيجة الطالب</h2>
+  <button onclick="sayHello()">اضغط للترحيب</button>
+  <br>
+  <br>
+  <input type="number" id="score" placeholder="أدخل الدرجة (من 100)">
+  <button class="grade-btn" onclick="checkGrade()">اعرف النتيجة</button>
+  <p id="result">النتيجة: -</p>
+  <script>
+    function sayHello() {
+      alert("أهلاً وسهلاً بك في صفحة النتائج!");
+    }
+    function checkGrade() {
+      let degree = Number(document.getElementById("score").value);
+        if (degree >= 50) {
+         document.getElementById("result").innerHTML = 'النتيجة: <span class="pass-text">ناجح!</span>';
+        } else {
+         document.getElementById("result").innerHTML = 'النتيجة: <span class="fail-text">راسب.</span>';
+        }
+        function toggleTheme() {
+      const body = document.body;
+      const icon = document.getElementById("theme-icon");
+      const text = document.getElementById("theme-text");
+
+      body.classList.toggle("light-mode");
+
+      icon.classList.remove("icon-animate");
+      void icon.offsetWidth;
+      icon.classList.add("icon-animate");
+
+      if (body.classList.contains("light-mode")) {
+        icon.innerText = "🌙";
+        text.innerText = "الوضع الليلي";
+      } else {
+        icon.innerText = "☀️";
+        text.innerText = "الوضع النهاري";
+      }
+    }
+    }
+  </script>
+</body>
+</html>
